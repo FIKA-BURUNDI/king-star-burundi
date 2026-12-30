@@ -4,102 +4,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KING STAR BURUNDI | Vente de véhicules</title>
+<title>KING STAR BURUNDI | Marketplace Automobile</title>
 <style>
-:root {
-  --gold:#d4af37;
-  --black:#101010;
-  --white:#fff;
-}
-* {box-sizing:border-box}
-body {
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f4f4f4;
-  color:#222;
-}
-header {
-  background:var(--black);
-  color:white;
-  padding:22px 6%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:15px;
-  border-bottom:3px solid var(--gold);
-}
-.logo {font-size:24px;font-weight:bold;color:var(--gold)}
-nav a {
-  color:white;text-decoration:none;margin:0 10px;font-size:14px;
-}
-nav a:hover {color:var(--gold)}
-.hero {
-  background:linear-gradient(120deg,#111,#333);
-  color:white;text-align:center;padding:75px 20px;
-}
-.hero h1 {font-size:38px;margin:0 0 15px}
-.hero h1 span {color:var(--gold)}
-.hero p {font-size:17px;color:#ddd}
-.btn {
-  display:inline-block;background:var(--gold);color:#111;
-  padding:13px 22px;border:0;border-radius:5px;
-  font-weight:bold;text-decoration:none;cursor:pointer;
-}
-section {padding:45px 6%}
-.section-title {text-align:center;margin-bottom:30px}
-.section-title h2 {font-size:28px}
-.section-title span {color:#b38b15}
-.filters {
-  display:flex;gap:10px;flex-wrap:wrap;
-  justify-content:center;margin-bottom:30px;
-}
-input,select,textarea {
-  padding:12px;width:100%;border:1px solid #ccc;
-  border-radius:5px;font-size:15px;
-}
-.filters input,.filters select {width:auto;min-width:180px}
-.cars {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:22px;
-}
-.car {
-  background:white;border-radius:9px;overflow:hidden;
-  box-shadow:0 3px 12px #0001;
-}
-.car img {
-  width:100%;height:190px;object-fit:cover;background:#ddd;
-}
-.car-content {padding:18px}
-.car h3 {margin:0 0 10px}
-.price {font-size:22px;color:#a47b00;font-weight:bold}
-.details {color:#666;font-size:14px;line-height:1.8}
-.status {
-  display:inline-block;background:#eee;padding:5px 9px;
-  border-radius:4px;font-size:12px;margin:8px 0;
-}
-.form-box {
-  max-width:750px;margin:auto;background:white;
-  padding:25px;border-radius:10px;
-  box-shadow:0 3px 12px #0001;
-}
-.form-grid {
-  display:grid;grid-template-columns:1fr 1fr;gap:15px;
-}
-.form-box label {display:block;font-weight:bold;margin:12px 0 6px}
-.form-box button {margin-top:20px;width:100%}
-footer {
-  background:#101010;color:white;text-align:center;
-  padding:30px 15px;border-top:3px solid var(--gold);
-}
-footer strong {color:var(--gold)}
-@media(max-width:600px) {
-  .hero h1 {font-size:28px}
-  nav {width:100%}
-  nav a {margin:0 6px}
-  .form-grid {grid-template-columns:1fr}
-}
+:root{--gold:#d4af37;--black:#101010;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222}
+header{background:#101010;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:3px solid var(--gold)}
+.logo{font-size:22px;font-weight:bold;color:var(--gold)}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#080808,#343434);color:white;text-align:center;padding:65px 15px}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#ddd}
+.btn{background:var(--gold);color:#111;border:0;border-radius:5px;padding:12px 20px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:#f0cf60}
+.btn-dark{background:#222;color:white}
+.btn-red{background:#b52b2b;color:white}
+section{padding:40px 5%}
+.heading{text-align:center;margin-bottom:25px}
+.heading span{color:#aa831b}
+.container{max-width:1000px;margin:auto}
+.panel{background:white;padding:22px;border-radius:9px;box-shadow:0 3px 12px #0001;margin:15px auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+label{font-weight:bold;display:block;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:5px;font-size:15px;background:white}
+button{font-size:14px}
+.full{width:100%;margin-top:15px}
+.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.car{background:white;border-radius:9px;overflow:hidden;box-shadow:0 3px 12px #0001}
+.car img{width:100%;height:190px;object-fit:cover;background:#ddd}
+.car-content{padding:16px}
+.car h3{margin:0 0 10px}
+.price{font-size:21px;font-weight:bold;color:#a47b00}
+.details{font-size:14px;color:#666;line-height:1.8;margin:10px 0}
+.tag{display:inline-block;background:#eee;padding:5px 9px;border-radius:4px;font-size:12px}
+.muted{color:#777;font-size:13px}
+.message{padding:12px;margin:12px 0;border-radius:5px;background:#eee;white-space:pre-wrap}
+.hidden{display:none!important}
+.admin-card{border:1px solid #ddd;padding:15px;border-radius:8px;margin:12px 0;background:white}
+footer{background:#101010;color:white;text-align:center;padding:30px;border-top:3px solid var(--gold)}
+footer strong{color:var(--gold)}
+#accountInfo{font-size:13px;color:#ddd}
+@media(max-width:600px){.hero h1{font-size:27px}header{align-items:flex-start}.logo{font-size:18px}}
 </style>
 </head>
 <body>
@@ -110,124 +58,146 @@ footer strong {color:var(--gold)}
     <a href="#accueil">Accueil</a>
     <a href="#voitures">Véhicules</a>
     <a href="#publier">Vendre</a>
-    <a href="#contact">Contact</a>
+    <a href="#compte">Compte</a>
+    <a href="#administration">Administration</a>
   </nav>
+  <div id="accountInfo">Non connecté</div>
 </header>
 
 <div class="hero" id="accueil">
   <h1>Votre voiture, <span>votre choix !</span></h1>
-  <p>Achat et vente de véhicules au Burundi en toute confiance.</p>
-  <a class="btn" href="#voitures">Voir les véhicules</a>
+  <p>Achat, vente et intermédiation automobile au Burundi.</p>
+  <a href="#voitures" class="btn">Découvrir les véhicules</a>
 </div>
 
 <section id="voitures">
-  <div class="section-title">
-    <h2>Nos <span>véhicules</span></h2>
-    <p>Découvrez les véhicules disponibles à la vente.</p>
+  <div class="heading">
+    <h2>Nos <span>véhicules disponibles</span></h2>
+    <p>Consultez les annonces validées par KING STAR BURUNDI.</p>
   </div>
-
-  <div class="filters">
-    <input id="search" placeholder="Rechercher une marque...">
-    <select id="fuel">
-      <option value="">Tous les carburants</option>
-      <option>Essence</option>
-      <option>Diesel</option>
-      <option>Hybride</option>
-      <option>Électrique</option>
-    </select>
-  </div>
-
-  <div class="cars" id="carList">
-    <div class="car">
-      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800" alt="Voiture">
-      <div class="car-content">
-        <h3>Chevrolet Camaro</h3>
-        <div class="price">Prix sur demande</div>
-        <span class="status">Exemple de véhicule</span>
-        <div class="details">
-          Année : 2022<br>
-          Carburant : Essence<br>
-          Transmission : Automatique<br>
-          Carte Rose : À confirmer
-        </div>
-      </div>
+  <div class="container">
+    <div class="grid" style="margin-bottom:20px">
+      <input id="search" placeholder="Rechercher marque ou modèle...">
+      <select id="fuelFilter">
+        <option value="">Tous les carburants</option>
+        <option>Essence</option><option>Diesel</option>
+        <option>Hybride</option><option>Électrique</option>
+      </select>
+      <select id="sortFilter">
+        <option value="new">Plus récents</option>
+        <option value="low">Prix croissant</option>
+        <option value="high">Prix décroissant</option>
+      </select>
     </div>
+    <div id="carList" class="cars">
+      <p>Chargement des véhicules...</p>
+    </div>
+    <div id="listingMessage" class="message hidden"></div>
+  </div>
+</section>
+
+<section id="compte">
+  <div class="heading"><h2>Votre <span>compte</span></h2></div>
+  <div class="panel container">
+    <div id="authForms">
+      <h3>Créer un compte</h3>
+      <form id="registerForm">
+        <label>Nom complet</label>
+        <input id="regName" required>
+        <label>Adresse e-mail</label>
+        <input id="regEmail" type="email" required>
+        <label>Mot de passe (minimum 6 caractères)</label>
+        <input id="regPassword" type="password" minlength="6" required>
+        <button class="btn full">Créer mon compte</button>
+      </form>
+      <hr>
+      <h3>Déjà inscrit ? Connexion</h3>
+      <form id="loginForm">
+        <label>Adresse e-mail</label>
+        <input id="loginEmail" type="email" required>
+        <label>Mot de passe</label>
+        <input id="loginPassword" type="password" required>
+        <button class="btn full">Se connecter</button>
+      </form>
+    </div>
+    <div id="loggedArea" class="hidden">
+      <h3>Bienvenue !</h3>
+      <p id="userDetails"></p>
+      <button id="logoutBtn" class="btn btn-dark">Se déconnecter</button>
+    </div>
+    <div id="authMessage" class="message hidden"></div>
   </div>
 </section>
 
 <section id="publier">
-  <div class="section-title">
+  <div class="heading">
     <h2>Publier un <span>véhicule</span></h2>
-    <p>Proposez votre véhicule à KING STAR BURUNDI.</p>
+    <p>Connectez-vous pour proposer votre véhicule.</p>
   </div>
-
-  <div class="form-box">
+  <div class="panel container">
     <form id="vehicleForm">
-      <div class="form-grid">
-        <div>
-          <label>Marque</label>
-          <input name="brand" required placeholder="Ex: Toyota">
-        </div>
-        <div>
-          <label>Modèle</label>
-          <input name="model" required placeholder="Ex: RAV4">
-        </div>
-        <div>
-          <label>Année</label>
-          <input name="year" type="number" required placeholder="2020">
-        </div>
-        <div>
-          <label>Prix (FBu)</label>
-          <input name="price" type="number" required>
-        </div>
+      <div class="grid">
+        <div><label>Marque</label><input name="brand" required placeholder="Toyota"></div>
+        <div><label>Modèle</label><input name="model" required placeholder="RAV4"></div>
+        <div><label>Année</label><input name="year" type="number" min="1950" max="2035" required></div>
+        <div><label>Prix (FBu)</label><input name="price" type="number" min="1" required></div>
         <div>
           <label>Carburant</label>
           <select name="fuel" required>
             <option value="">Choisir</option>
-            <option>Essence</option>
-            <option>Diesel</option>
-            <option>Hybride</option>
-            <option>Électrique</option>
+            <option>Essence</option><option>Diesel</option>
+            <option>Hybride</option><option>Électrique</option>
           </select>
         </div>
         <div>
-          <label>Kilométrage</label>
-          <input name="mileage" type="number" placeholder="Ex: 80000">
+          <label>Transmission</label>
+          <select name="transmission">
+            <option>Manuelle</option><option>Automatique</option>
+          </select>
         </div>
+        <div><label>Kilométrage (km)</label><input name="mileage" type="number" min="0"></div>
         <div>
           <label>Carte Rose</label>
           <select name="carteRose">
-            <option>Oui</option>
-            <option>Non</option>
-            <option>En cours</option>
+            <option>Oui</option><option>Non</option><option>En cours</option>
           </select>
         </div>
-        <div>
-          <label>Localisation</label>
-          <input name="location" placeholder="Ex: Bujumbura">
-        </div>
+        <div><label>Couleur</label><input name="color"></div>
+        <div><label>Localisation</label><input name="location" required placeholder="Bujumbura"></div>
+        <div><label>Téléphone</label><input name="phone" type="tel" required placeholder="+257..."></div>
+        <div><label>Photo du véhicule</label><input name="photo" type="file" accept="image/*" required></div>
       </div>
-
-      <label>Numéro de téléphone</label>
-      <input name="phone" type="tel" required placeholder="+257...">
-
-      <label>Description du véhicule</label>
+      <label>Description</label>
       <textarea name="description" rows="4" placeholder="Décrivez votre véhicule..."></textarea>
-
-      <button class="btn" type="submit">Envoyer ma proposition</button>
+      <button id="submitVehicle" class="btn full">Envoyer pour validation</button>
     </form>
-    <p id="formMessage"></p>
+    <p class="muted">Votre annonce sera visible après validation par l'administration.</p>
+    <div id="vehicleMessage" class="message hidden"></div>
+  </div>
+</section>
+
+<section id="administration">
+  <div class="heading">
+    <h2>Espace <span>Administration</span></h2>
+    <p>Réservé au Directeur Général de KING STAR BURUNDI.</p>
+  </div>
+  <div class="container panel">
+    <p id="adminNotice">Connectez-vous avec votre compte administrateur pour accéder à cet espace.</p>
+    <div id="adminPanel" class="hidden">
+      <h3>Annonces à traiter</h3>
+      <div id="pendingList">Chargement...</div>
+      <h3>Autres annonces</h3>
+      <div id="otherList"></div>
+    </div>
   </div>
 </section>
 
 <section id="contact">
-  <div class="section-title">
-    <h2>Contactez <span>KING STAR BURUNDI</span></h2>
-    <p>Votre partenaire pour acheter et vendre des véhicules au Burundi.</p>
-  </div>
-  <div style="text-align:center">
+  <div class="heading"><h2>Contactez <span>KING STAR BURUNDI</span></h2></div>
+  <div class="panel container" style="text-align:center">
     <p>📍 Burundi – Bujumbura</p>
-    <p>📞 Contact : à compléter</p>
+    <p>📞 Téléphone : à compléter</p>
+    <p>Votre partenaire pour acheter et vendre des véhicules.</p>
   </div>
 </section>
 
@@ -237,29 +207,369 @@ footer strong {color:var(--gold)}
   <p>© 2026 KING STAR BURUNDI. Tous droits réservés.</p>
 </footer>
 
-<script>
-const search = document.getElementById("search");
-const fuel = document.getElementById("fuel");
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import {
+  getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword,
+  signOut, onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+import {
+  getFirestore, collection, addDoc, getDocs, doc, getDoc,
+  updateDoc, deleteDoc, query, where, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+import {
+  getStorage, ref, uploadBytes, getDownloadURL
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-storage.js";
 
-function filterCars() {
-  const query = search.value.toLowerCase();
-  document.querySelectorAll(".car").forEach(car => {
-    const matchesText = car.innerText.toLowerCase().includes(query);
-    const matchesFuel = !fuel.value || car.innerText.includes(fuel.value);
-    car.style.display = matchesText && matchesFuel ? "" : "none";
+const firebaseConfig = {
+  apiKey: "AIzaSyBt92jxgp9SbF-W8tYwI0Iy3e7QT8TxlJ0",
+  authDomain: "king-star-burundi.firebaseapp.com",
+  projectId: "king-star-burundi",
+  storageBucket: "king-star-burundi.firebasestorage.app",
+  messagingSenderId: "429361590874",
+  appId: "1:429361590874:web:a7115ab0d72d08d9189e63",
+  measurementId: "G-FJB2CKGVH4"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const storage = getStorage(app);
+
+let currentUser = null;
+let isAdmin = false;
+let allCars = [];
+
+const $ = id => document.getElementById(id);
+
+function showMessage(id, message) {
+  const el = $(id);
+  el.textContent = message;
+  el.classList.remove("hidden");
+}
+function hideMessage(id) {
+  $(id).classList.add("hidden");
+}
+function errorText(error) {
+  const messages = {
+    "auth/email-already-in-use":"Cette adresse e-mail est déjà utilisée.",
+    "auth/invalid-email":"Adresse e-mail invalide.",
+    "auth/weak-password":"Le mot de passe doit contenir au moins 6 caractères.",
+    "auth/invalid-credential":"Adresse e-mail ou mot de passe incorrect.",
+    "permission-denied":"Accès refusé. Vérifiez les règles Firebase.",
+    "storage/unauthorized":"Autorisation de photo refusée. Vérifiez Storage."
+  };
+  return messages[error.code] || error.message || "Une erreur est survenue.";
+}
+
+$("registerForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  hideMessage("authMessage");
+  try {
+    const name = $("regName").value.trim();
+    const email = $("regEmail").value.trim();
+    const password = $("regPassword").value;
+    const credential = await createUserWithEmailAndPassword(auth,email,password);
+    await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js")
+      .then(({setDoc}) => setDoc(doc(db,"users",credential.user.uid),{
+        name,email,role:"user",status:"active",createdAt:serverTimestamp()
+      }));
+    showMessage("authMessage","Compte créé avec succès !");
+    $("registerForm").reset();
+  } catch(error) {
+    showMessage("authMessage",errorText(error));
+  }
+});
+
+$("loginForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  hideMessage("authMessage");
+  try {
+    await signInWithEmailAndPassword(
+      auth,$("loginEmail").value.trim(),$("loginPassword").value
+    );
+    showMessage("authMessage","Connexion réussie !");
+    $("loginForm").reset();
+  } catch(error) {
+    showMessage("authMessage",errorText(error));
+  }
+});
+
+$("logoutBtn").addEventListener("click", () => signOut(auth));
+
+onAuthStateChanged(auth, async user => {
+  currentUser = user;
+  isAdmin = false;
+
+  if (user) {
+    try {
+      const userDoc = await getDoc(doc(db,"users",user.uid));
+      if (userDoc.exists()) {
+        isAdmin = userDoc.data().role === "admin";
+      }
+    } catch(error) {
+      console.error(error);
+    }
+    $("accountInfo").textContent = user.email;
+    $("authForms").classList.add("hidden");
+    $("loggedArea").classList.remove("hidden");
+    $("userDetails").textContent = user.email + (isAdmin ? " — Administrateur" : " — Utilisateur");
+  } else {
+    $("accountInfo").textContent = "Non connecté";
+    $("authForms").classList.remove("hidden");
+    $("loggedArea").classList.add("hidden");
+  }
+
+  $("adminPanel").classList.toggle("hidden",!isAdmin);
+  $("adminNotice").classList.toggle("hidden",isAdmin);
+
+  await loadCars();
+  if (isAdmin) await loadAdminCars();
+});
+
+async function loadCars() {
+  const list = $("carList");
+  list.innerHTML = "<p>Chargement des véhicules...</p>";
+  try {
+    const q = query(collection(db,"vehicles"),where("status","==","approved"));
+    const snapshot = await getDocs(q);
+    allCars = snapshot.docs.map(d=>({id:d.id,...d.data()}));
+    displayCars();
+  } catch(error) {
+    list.innerHTML = "<p>Impossible de charger les véhicules : "+errorText(error)+"</p>";
+  }
+}
+
+function displayCars() {
+  const search = $("search").value.toLowerCase();
+  const fuel = $("fuelFilter").value;
+  const sort = $("sortFilter").value;
+
+  let cars = allCars.filter(car => {
+    const text = ((car.brand||"")+" "+(car.model||"")+" "+(car.location||"")).toLowerCase();
+    return text.includes(search) && (!fuel || car.fuel === fuel);
+  });
+
+  if(sort==="low") cars.sort((a,b)=>(Number(a.price)||0)-(Number(b.price)||0));
+  if(sort==="high") cars.sort((a,b)=>(Number(b.price)||0)-(Number(a.price)||0));
+  if(sort==="new") cars.sort((a,b)=>(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0));
+
+  const list = $("carList");
+  list.innerHTML = "";
+
+  if(!cars.length) {
+    list.innerHTML="<p>Aucun véhicule disponible pour le moment.</p>";
+    return;
+  }
+
+  cars.forEach(car=>{
+    const card=document.createElement("div");
+    card.className="car";
+
+    const img=document.createElement("img");
+    img.src=car.photoUrl || "https://placehold.co/600x400?text=KING+STAR+BURUNDI";
+    img.alt="Photo du véhicule";
+    card.appendChild(img);
+
+    const content=document.createElement("div");
+    content.className="car-content";
+
+    const title=document.createElement("h3");
+    title.textContent=(car.brand||"")+" "+(car.model||"");
+    content.appendChild(title);
+
+    const price=document.createElement("div");
+    price.className="price";
+    price.textContent=Number(car.price||0).toLocaleString("fr-FR")+" FBu";
+    content.appendChild(price);
+
+    const details=document.createElement("div");
+    details.className="details";
+    details.textContent=
+      "Année : "+(car.year||"—")+
+      "\nCarburant : "+(car.fuel||"—")+
+      "\nTransmission : "+(car.transmission||"—")+
+      "\nKilométrage : "+(car.mileage||"—")+" km"+
+      "\nCarte Rose : "+(car.carteRose||"—")+
+      "\nLocalisation : "+(car.location||"—")+
+      "\nTéléphone : "+(car.phone||"—");
+    details.style.whiteSpace="pre-line";
+    content.appendChild(details);
+
+    if(car.description) {
+      const desc=document.createElement("p");
+      desc.textContent=car.description;
+      content.appendChild(desc);
+    }
+
+    const contact=document.createElement("a");
+    contact.className="btn";
+    contact.textContent="Contacter le vendeur";
+    contact.href="https://wa.me/"+(car.phone||"").replace(/\D/g,"");
+    contact.target="_blank";
+    contact.rel="noopener";
+    content.appendChild(contact);
+
+    card.appendChild(content);
+    list.appendChild(card);
   });
 }
 
-search.addEventListener("input", filterCars);
-fuel.addEventListener("change", filterCars);
+$("search").addEventListener("input",displayCars);
+$("fuelFilter").addEventListener("change",displayCars);
+$("sortFilter").addEventListener("change",displayCars);
 
-document.getElementById("vehicleForm").addEventListener("submit", function(e) {
+$("vehicleForm").addEventListener("submit",async e=>{
   e.preventDefault();
-  document.getElementById("formMessage").textContent =
-    "Merci ! Votre formulaire est prêt. L'envoi réel sera activé après la connexion à Firebase.";
-  this.reset();
+  hideMessage("vehicleMessage");
+
+  if(!currentUser) {
+    showMessage("vehicleMessage","Vous devez d'abord créer un compte ou vous connecter.");
+    location.hash="#compte";
+    return;
+  }
+
+  const form=e.currentTarget;
+  const data=new FormData(form);
+  const file=data.get("photo");
+
+  if(!file || !file.size) {
+    showMessage("vehicleMessage","Veuillez choisir une photo du véhicule.");
+    return;
+  }
+  if(file.size>5*1024*1024) {
+    showMessage("vehicleMessage","La photo ne doit pas dépasser 5 Mo.");
+    return;
+  }
+  if(!file.type.startsWith("image/")) {
+    showMessage("vehicleMessage","Veuillez choisir un fichier image.");
+    return;
+  }
+
+  const button=$("submitVehicle");
+  button.disabled=true;
+  button.textContent="Envoi en cours...";
+
+  try {
+    const vehicleRef=doc(collection(db,"vehicles"));
+    const photoRef=ref(storage,"vehiclePhotos/"+currentUser.uid+"/"+vehicleRef.id+"/"+Date.now()+"_"+file.name.replace(/[^a-zA-Z0-9._-]/g,"_"));
+    await uploadBytes(photoRef,file);
+    const photoUrl=await getDownloadURL(photoRef);
+
+    await addDoc(collection(db,"vehicles"),{
+      brand:String(data.get("brand")).trim(),
+      model:String(data.get("model")).trim(),
+      year:Number(data.get("year")),
+      price:Number(data.get("price")),
+      fuel:data.get("fuel"),
+      transmission:data.get("transmission"),
+      mileage:Number(data.get("mileage")||0),
+      carteRose:data.get("carteRose"),
+      color:data.get("color")||"",
+      location:String(data.get("location")).trim(),
+      phone:String(data.get("phone")).trim(),
+      description:data.get("description")||"",
+      photoUrl,
+      ownerId:currentUser.uid,
+      status:"pending",
+      createdAt:serverTimestamp()
+    });
+
+    showMessage("vehicleMessage","Votre annonce a été envoyée. Elle sera publiée après validation par KING STAR BURUNDI.");
+    form.reset();
+    if(isAdmin) await loadAdminCars();
+  } catch(error) {
+    showMessage("vehicleMessage","Erreur : "+errorText(error));
+  } finally {
+    button.disabled=false;
+    button.textContent="Envoyer pour validation";
+  }
 });
+
+async function loadAdminCars() {
+  if(!isAdmin) return;
+  $("pendingList").textContent="Chargement...";
+  $("otherList").textContent="";
+  try {
+    const snapshot=await getDocs(collection(db,"vehicles"));
+    const vehicles=snapshot.docs.map(d=>({id:d.id,...d.data()}));
+    const pending=vehicles.filter(v=>v.status==="pending");
+    const others=vehicles.filter(v=>v.status!=="pending");
+
+    $("pendingList").innerHTML="";
+    $("otherList").innerHTML="";
+
+    if(!pending.length) $("pendingList").textContent="Aucune annonce en attente.";
+
+    pending.forEach(v=>renderAdminCard(v,$("pendingList")));
+    others.forEach(v=>renderAdminCard(v,$("otherList")));
+  } catch(error) {
+    $("pendingList").textContent=errorText(error);
+  }
+}
+
+function renderAdminCard(v,parent) {
+  const card=document.createElement("div");
+  card.className="admin-card";
+
+  const title=document.createElement("h3");
+  title.textContent=(v.brand||"")+" "+(v.model||"")+" — "+(v.price||0)+" FBu";
+  card.appendChild(title);
+
+  const info=document.createElement("p");
+  info.textContent="Statut : "+v.status+" | Vendeur : "+(v.phone||"");
+  card.appendChild(info);
+
+  const photo=document.createElement("img");
+  photo.src=v.photoUrl||"";
+  photo.alt="Photo du véhicule";
+  photo.style="width:180px;max-height:120px;object-fit:cover";
+  card.appendChild(photo);
+
+  if(v.status==="pending") {
+    const approve=document.createElement("button");
+    approve.className="btn";
+    approve.textContent="Valider";
+    approve.onclick=()=>changeStatus(v.id,"approved");
+    card.appendChild(approve);
+
+    const reject=document.createElement("button");
+    reject.className="btn btn-red";
+    reject.style.marginLeft="8px";
+    reject.textContent="Refuser";
+    reject.onclick=()=>changeStatus(v.id,"rejected");
+    card.appendChild(reject);
+  }
+
+  const remove=document.createElement("button");
+  remove.className="btn btn-dark";
+  remove.style.marginLeft="8px";
+  remove.textContent="Supprimer";
+  remove.onclick=async()=>{
+    if(confirm("Supprimer définitivement cette annonce ?")) {
+      try {
+        await deleteDoc(doc(db,"vehicles",v.id));
+        await loadAdminCars();
+        await loadCars();
+      } catch(error) {
+        alert(errorText(error));
+      }
+    }
+  };
+  card.appendChild(remove);
+  parent.appendChild(card);
+}
+
+async function changeStatus(id,status) {
+  if(!isAdmin) return;
+  try {
+    await updateDoc(doc(db,"vehicles",id),{status});
+    await loadAdminCars();
+    await loadCars();
+  } catch(error) {
+    alert(errorText(error));
+  }
+}
 </script>
 </body>
 </html>
-
